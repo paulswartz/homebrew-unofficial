@@ -15,8 +15,8 @@ class OpAwsHelpers < Formula
   desc "Scripts to help use AWS with 1Password"
   homepage "https://gitlab.com/paulswartz/op-aws-helpers"
   url "https://gitlab.com/paulswartz/op-aws-helpers.git",
-      revision: "41339077acb327853655ba5283d952a0bbced29f"
-  version "0.1.0"
+      revision: "937507fd34cad665f7fb99a4e885dab4c92f3dd4"
+  version "0.2.0"
   license "Unlicense"
 
   depends_on "awscli"
